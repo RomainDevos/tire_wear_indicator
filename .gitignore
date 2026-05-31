@@ -1,0 +1,53 @@
+# Environnements virtuels
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Modèles lourds
+*.pth
+*.pt
+
+# Images volumineuses (uniquement dataset)
+datasets/**/*.jpg
+datasets/**/*.png
+
+# Dossiers de dataset local
+datasets/balanced/
+datasets/augmented/
+datasets/tmp/
+
+# Résultats d'entraînement
+outputs/
+runs/
+logs/
+*.log
+
+# Dossiers internes
+data_tu/
+subset_coco/
+.cache/
+
+# Claude Code
+.claude/
+
+# Anciens noms de fichiers
+*.gitignore.txt
+README.md.txt
+
+# Fichiers de dataset (trop lourds pour GitHub)
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/train/
+datasets/val/
+datasets/image_balanced/
+
+# Images dans data_aug
+data_aug/**/*.jpg
+data_aug/**/*.jpeg
+data_aug/**/*.png

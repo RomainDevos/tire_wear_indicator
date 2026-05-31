@@ -12,7 +12,7 @@ from models.ssd_utils import build_ssd
 from training.train_eval import train_and_evaluate, detection_collate, validate
 from training.metrics import compute_coco_ap
 
-from utilities.visualize import predict_image, visualize_predictions  # si tu veux isoler les visualisations
+from models.ssd_utils import predict_image, visualize_predictions
 
 # -------------------------------------------------------------
 # Configuration principale
